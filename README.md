@@ -6,6 +6,4 @@
 - 🤔 I’m seeking guidance with Rust and Go.  
 - 💬 Feel free to ask me about Authorization and Authentication.  
 - 📫 You can reach me on LinkedIn: [@hanoj-budime](https://www.linkedin.com/in/hanoj-budime/).  
-- 😄 Pronouns: He/Him  
-
-![hanoj-budime's Stats](https://github-readme-stats.vercel.app/api?username=hanoj-budime&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+- 😄 Pronouns: He/Him
